@@ -1,0 +1,30 @@
+/* Estilo para o canvas */
+canvas {
+    border: 2px solid black;
+    background: #d3d3d3; /* Fundo cinza claro */
+    display: block;
+    margin: auto;
+}
+
+/* Estilos gerais do corpo */
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #333; /* Fundo da página preto */
+    color: white;
+}
+
+/* Estilo para a mensagem de Game Over */
+#gameOver {
+    font-size: 28px;
+    font-weight: bold;
+    color: red;
+    display: none;
+}
+
+/* Estilo para a pontuação */
+#score {
+    font-size: 24px;
+    font-weight: bold;
+}
+
